@@ -2,8 +2,8 @@
 include('header.php');?>
 
 <div class="d-flex justify-content-center align-items-center vh-100 bg-lightblue">
-    <form action="" method="post"class="w-25">
-        <h1 class="h3 mb-3 fw-normal">please sign up</h1>
+    <form action="loginLogic.php" method="post"class="w-25">
+        <h1 class="h3 mb-3 fw-normal">please log in</h1>
             
    
     <label for="inputusername">username:</label>
@@ -13,7 +13,7 @@ include('header.php');?>
 
     <button type="submit" class="btn btn-primary btn-lg" name="submit">sign up</button>
 
-    <small> already have a account?<a href="login.php">log in</a></small>
+    <small> don't have a account?<a href="signup.php">sign up</a></small>
 
 
 
