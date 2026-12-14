@@ -3,8 +3,8 @@
 include_once("connection.php");
 
 if(isset($_POST['submit'])) {
-    $username=$_POST[':username'];
-    $password=$_POST[':password'];
+    $username=$_POST['username'];
+    $password=$_POST['password'];
 
     if(empty($username) || empty($password)){
         echo "please fill all the fields";
