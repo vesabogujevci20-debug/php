@@ -1,3 +1,20 @@
+<?php
+include_once("connection.php");
+
+$sql="select * from users";
+
+$getusers=$conn->prepare($sql);
+$getusers->execute();
+
+$users=$getusers->fetchAll();
+
+
+
+
+?>
+
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -17,20 +34,6 @@
 </head>
 <body>
 
-<?php
-include_once("connection.php");
-
-$sql="select * from users";
-
-$getusers=$conn->prepare($sql);
-$getusers->execute();
-
-$users=$getusers->fetchAll();
-
-
-
-
-?>
 <h2>users<h2>
     <table>
         <tr>

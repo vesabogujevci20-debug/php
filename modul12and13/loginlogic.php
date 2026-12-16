@@ -19,11 +19,11 @@ if(isset($_POST['submit'])) {
         if($user && password_verify($password,$user['password'])){
             session_regenerate_id(true);
             $_SESSION['username']=$user['username'];
-            header('location;dashboard.php');
+            header('location:dashboard.php');
             exit;
         }else{
             echo "usename or password incorrect";
-            echo "<br><a href='login.php'>log in<</a>";
+            echo "<br><a href='login.php'>log in</a>";
 
         }    
 
